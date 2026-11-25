@@ -1,0 +1,39 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content">
+<LinearLayout
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:paddingHorizontal="24dp"
+    android:paddingTop="16dp" android:paddingBottom="8dp">
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="@string/personal_server">
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/server" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:inputType="textUri"
+            android:maxLines="1" />
+    </com.google.android.material.textfield.TextInputLayout>
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        android:layout_marginTop="12dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="@string/personal_username">
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/username" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:inputType="text"
+            android:maxLines="1" />
+    </com.google.android.material.textfield.TextInputLayout>
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        android:layout_marginTop="12dp"
+        app:endIconMode="password_toggle"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="@string/personal_password">
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/password" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:inputType="textPassword"
+            android:saveEnabled="false" android:maxLines="1" />
+    </com.google.android.material.textfield.TextInputLayout>
+</LinearLayout>
+</ScrollView>

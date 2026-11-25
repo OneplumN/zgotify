@@ -1,0 +1,24 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingHorizontal="24dp"
+        android:paddingTop="12dp">
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/personal_filter_source" android:labelFor="@+id/filter_topic"
+            android:textAppearance="?attr/textAppearanceSubtitle2" />
+        <androidx.appcompat.widget.AppCompatSpinner
+            android:id="@id/filter_topic" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="48dp"
+            android:spinnerMode="dialog" />
+        <com.google.android.material.checkbox.MaterialCheckBox
+            android:id="@+id/filter_unread" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="48dp"
+            android:text="@string/personal_only_unread" />
+        <com.google.android.material.checkbox.MaterialCheckBox
+            android:id="@+id/filter_hidden" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="48dp"
+            android:text="@string/personal_hidden" />
+    </LinearLayout>
+</ScrollView>

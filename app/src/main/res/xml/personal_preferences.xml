@@ -1,0 +1,31 @@
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory app:title="@string/personal_account_section" app:iconSpaceReserved="false">
+        <Preference android:key="personal_account_summary" app:selectable="false" app:iconSpaceReserved="false" />
+        <Preference android:key="personal_change_password" android:title="@string/personal_change_password" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+    <PreferenceCategory app:title="@string/personal_appearance" app:iconSpaceReserved="false">
+        <ListPreference android:defaultValue="@string/theme_default"
+            android:entries="@array/personal_theme_entries" android:entryValues="@array/mode"
+            android:key="@string/setting_key_theme" android:title="@string/personal_theme"
+            app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <ListPreference android:defaultValue="@string/message_layout_value_normal"
+            android:entries="@array/personal_layout_entries" android:entryValues="@array/message_layout_values"
+            android:key="@string/setting_key_message_layout" android:title="@string/personal_layout"
+            app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <ListPreference android:defaultValue="@string/time_format_value_relative"
+            android:entries="@array/personal_time_entries" android:entryValues="@array/time_format_values"
+            android:key="@string/setting_key_time_format" android:title="@string/personal_time_format"
+            app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+    <PreferenceCategory app:title="@string/personal_notifications" app:iconSpaceReserved="false">
+        <SwitchPreferenceCompat android:key="personal_background" android:title="@string/personal_background" app:persistent="false" app:iconSpaceReserved="false" />
+        <Preference android:key="personal_notifications" android:title="@string/personal_system_notifications" app:iconSpaceReserved="false" />
+        <Preference android:key="personal_battery" android:title="@string/personal_battery" app:iconSpaceReserved="false" />
+        <Preference android:key="personal_app_settings" android:title="@string/personal_app_settings" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+    <PreferenceCategory app:title="@string/personal_diagnostics_sync" app:iconSpaceReserved="false">
+        <Preference android:key="personal_diagnostics" android:title="@string/personal_diagnostics" app:iconSpaceReserved="false" />
+        <Preference android:key="personal_pending" android:title="@string/personal_pending" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+</PreferenceScreen>

@@ -1,0 +1,106 @@
+<resources>
+    <string name="personal_exit_selection">退出多选</string>
+    <plurals name="personal_selection_count">
+        <item quantity="other">已选择 %d 条</item>
+    </plurals>
+    <string name="personal_message_detail">告警详情</string>
+    <string name="personal_message_detail_footer">%1$s · 发送于 %2$s</string>
+    <string name="personal_message_workflow_status">处理状态：%1$s</string>
+    <string name="personal_message_workflow_actor">处理人：%1$s</string>
+    <string name="personal_message_workflow_time">处理时间：%1$s</string>
+    <string name="personal_message_unknown_source">未知来源</string>
+    <string name="personal_appearance">外观</string>
+    <string name="personal_theme">主题</string>
+    <string name="personal_layout">消息布局</string>
+    <string name="personal_time_format">时间格式</string>
+    <string name="personal_notifications">通知</string>
+    <string name="personal_battery">电池优化设置</string>
+    <string-array name="personal_theme_entries">
+        <item>浅色</item><item>深色</item><item>跟随系统</item>
+    </string-array>
+    <string-array name="personal_layout_entries">
+        <item>标准</item><item>紧凑</item>
+    </string-array>
+    <string-array name="personal_time_entries">
+        <item>具体时间</item><item>相对时间</item>
+    </string-array>
+    <string name="personal_switch">切换</string>
+    <string name="personal_edit_account">编辑账号</string>
+    <string name="personal_save_and_sign_in">保存并登录</string>
+    <string name="personal_account_section">个人账号</string>
+    <string name="personal_remove">移除</string>
+    <string name="personal_remove_from_device">从此设备移除</string>
+    <string name="personal_cancel">取消</string>
+    <string name="personal_sign_in">登录</string>
+    <string name="personal_change_password">修改密码</string>
+    <string name="personal_change_password_title">修改「%1$s」的密码</string>
+    <string name="personal_old_password">旧密码</string>
+    <string name="personal_new_password">新密码</string>
+    <string name="personal_confirm_password">确认新密码</string>
+    <string name="personal_password_session_notice">修改后，该账号在所有设备上都需要重新登录。</string>
+    <string name="personal_old_password_required">请输入旧密码</string>
+    <string name="personal_password_length">新密码须为 12–72 个 UTF-8 字节</string>
+    <string name="personal_password_mismatch">两次输入的新密码不一致</string>
+    <string name="personal_password_auth_failed">旧密码错误或登录已失效，请核对后重试</string>
+    <string name="personal_password_changed">密码已修改，请使用新密码登录</string>
+    <string name="personal_remove_title">移除账号「%1$s」？</string>
+    <string name="personal_remove_description">此设备上的登录状态、消息缓存和通知将被清除。\n\n服务端账号和消息会保留。</string>
+    <string name="personal_remove_pending">\n\n还有 %1$d 条待同步操作，移除后将丢弃这些本机修改。</string>
+    <string name="personal_current">当前账号</string>
+    <string name="personal_close">关闭</string>
+    <string name="personal_message_actions">个人消息操作</string>
+    <string name="personal_login">个人账号登录</string>
+    <string name="personal_server">服务地址</string>
+    <string name="personal_username">用户名</string>
+    <string name="personal_password">密码</string>
+    <string name="personal_inbox">全部消息</string>
+    <string name="personal_messages">消息</string>
+    <string name="personal_unread_filter">未读</string>
+    <string name="personal_message_group">消息</string>
+    <string name="personal_topic_group">按主题查看</string>
+    <string name="personal_workflow_group">处理状态</string>
+    <string name="personal_all_statuses">全部</string>
+    <string name="personal_filters">筛选</string>
+    <string name="personal_filter_topic">主题</string>
+    <string name="personal_all_topics">全部主题</string>
+    <string name="personal_filter_source">来源</string>
+    <string name="personal_all_sources">全部来源</string>
+    <string name="personal_only_unread">仅未读</string>
+    <string name="personal_apply_filters">应用</string>
+    <string name="personal_reset_filters">清除</string>
+    <string name="personal_diagnostics_sync">诊断与同步</string>
+    <string name="personal_pending_empty">暂无待同步操作</string>
+    <string name="personal_copy_diagnostics">复制</string>
+    <string name="personal_workflow_change">更改处理状态</string>
+    <string name="personal_workflow_conflict">同事已更新处理状态，刷新后可重试</string>
+    <string name="personal_add_account_button">添加账号</string>
+    <string name="personal_account_actions">%1$s 账号的更多操作</string>
+    <string name="personal_management_group">管理</string>
+    <string name="personal_hidden">已隐藏</string>
+    <string name="personal_favorites">收藏</string>
+    <string name="personal_accounts">账号管理</string>
+    <string name="personal_add_account">添加个人账号</string>
+    <string name="personal_settings">设置</string>
+    <string name="personal_diagnostics">通知诊断</string>
+    <string name="personal_pending">同步队列</string>
+    <string name="personal_logout">退出当前账号</string>
+    <string name="personal_more">加载更早消息</string>
+    <string name="personal_empty_page">当前页暂无匹配消息</string>
+    <string name="personal_refresh">刷新</string>
+    <string name="personal_background">后台接收</string>
+    <string name="personal_system_notifications">系统通知设置</string>
+    <string name="personal_app_settings">应用后台权限</string>
+    <string name="personal_read">标为已读</string>
+    <string name="personal_unread">标为未读</string>
+    <string name="personal_hide">对我隐藏</string>
+    <string name="personal_restore">恢复显示</string>
+    <string name="personal_favorite">收藏</string>
+    <string name="personal_unfavorite">取消收藏</string>
+    <string name="personal_copy">复制消息</string>
+    <string name="personal_login_failed">登录失败：%1$s</string>
+    <string name="personal_request_failed">请求失败：%1$s</string>
+    <string name="personal_expired">登录已失效，请重新登录</string>
+    <string name="personal_state">%1$s · P%2$d</string>
+    <string name="personal_drawer_open">打开导航</string>
+    <string name="personal_drawer_close">关闭导航</string>
+</resources>

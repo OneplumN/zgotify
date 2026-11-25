@@ -1,0 +1,10 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <application>
+        <service android:name="com.github.gotify.service.WebSocketService" tools:node="remove" />
+        <receiver android:name="com.github.gotify.init.BootCompletedReceiver" tools:node="remove" />
+        <activity android:name="com.github.gotify.sharing.ShareActivity" tools:node="remove" />
+        <activity android:name="com.github.gotify.login.LoginActivity" tools:node="remove" />
+        <activity android:name="com.github.gotify.messages.MessagesActivity" tools:node="remove" />
+    </application>
+</manifest>

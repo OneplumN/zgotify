@@ -21,6 +21,7 @@ android {
         vectorDrawables.useSupportLibrary = true
         signingConfig = signingConfigs.getByName("debug")
         resValue("string", "app_name", "zgotify")
+        buildConfigField("boolean", "PERSONAL_BACKEND", "false")
     }
     buildTypes {
         release {
@@ -31,9 +32,18 @@ android {
             )
         }
         register("development") {
+            matchingFallbacks += "debug"
             applicationIdSuffix = ".dev"
             isDebuggable = true
             resValue("string", "app_name", "zgotify")
+        }
+        register("personal") {
+            initWith(getByName("debug"))
+            matchingFallbacks += "debug"
+            applicationIdSuffix = ".personal.preview"
+            versionNameSuffix = "-personal-preview.2"
+            buildConfigField("boolean", "PERSONAL_BACKEND", "true")
+            resValue("string", "app_name", "zgotify Personal Preview")
         }
     }
     buildFeatures {
@@ -79,6 +89,7 @@ dependencies {
     val markwonVersion = "4.6.2"
     val tinylogVersion = "2.7.0"
     implementation(project(":client"))
+    implementation(project(":personal-core"))
     implementation("androidx.appcompat:appcompat:1.7.1")
     implementation("androidx.core:core-splashscreen:1.0.1")
     implementation("com.google.android.material:material:1.12.0")

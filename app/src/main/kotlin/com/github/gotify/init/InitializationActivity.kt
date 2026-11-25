@@ -12,6 +12,8 @@ import androidx.core.content.ContextCompat
 import androidx.core.net.toUri
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import com.github.gotify.R
+import com.github.gotify.BuildConfig
+import com.github.gotify.personal.PersonalMessagesActivity
 import com.github.gotify.Settings
 import com.github.gotify.accounts.AccountStore
 import com.github.gotify.api.ApiException
@@ -42,6 +44,13 @@ internal class InitializationActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        if (BuildConfig.PERSONAL_BACKEND) {
+            installSplashScreen()
+            startActivity(Intent(this, PersonalMessagesActivity::class.java).setData(intent.data)
+                .addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP))
+            finish()
+            return
+        }
         val accountStore = AccountStore(this)
         accountStore.migrateLegacyIfNeeded()
         ensureActiveAccount(accountStore)

@@ -42,6 +42,11 @@
             android:exported="false"
             android:launchMode="singleTask"
             android:theme="@style/AppTheme.NoActionBar" />
+        <activity android:name=".personal.PersonalMessagesActivity"
+            android:exported="false" android:launchMode="singleTop"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity android:name=".personal.PersonalSettingsActivity"
+            android:exported="false" android:theme="@style/AppTheme.NoActionBar" />
         <activity
             android:name=".login.LoginActivity"
             android:exported="true"

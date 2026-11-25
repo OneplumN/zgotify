@@ -17,3 +17,5 @@ dependencyResolutionManagement {
 rootProject.name = "Gotify Android"
 include(":app")
 include(":client")
+include(":personal-core")
+project(":personal-core").projectDir = file("platform/personal-core")
